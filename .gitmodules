@@ -1,0 +1,12 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/nstilt1/abcSite
+	branch = master
+[submodule "backend"]
+	path = backend
+	url = https://github.com/nstilt1/abc-backend
+	branch = master
+[submodule "infra-cdk"]
+	path = infra-cdk
+	url = https://github.com/nstilt1/hephaestus-infra
+	branch = master
